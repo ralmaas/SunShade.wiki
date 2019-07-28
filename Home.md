@@ -17,3 +17,11 @@ The Tx/Rx used for uploading the Tasmota code has to be soldered to the ESP8285 
 Downloaded the Tasmota source code (version 6.6.0), compiled and uploaded.
 After the initial setup to local WiFi the Tasmota is configured for the module:
 ![Tasmota-configuration](https://github.com/ralmaas/SunShade/blob/master/tasmota-config.png)
+Configured as “Generic (18)” and then a command line command to get the GPIO10 (Setoption51 on) 
+Note: Since GPIO14 is available on the 6-pin header it will be used for the STOP-button.
+The initial testing went OK, but there is one problem; button #3.
+As mentioned in the Tasmota-Wiki this button is connected to an unidentified chip that causes different behaviours of the board. You may have to step through different “operation modes” before the unit is under normal control.
+The good thing is that once this mode is found it SEEMS to “survive” a power down/up.
+But for the unit to be placed in normal operation I would like to be sure of the behaviour of the unit.
+Hence:
+## HW modification

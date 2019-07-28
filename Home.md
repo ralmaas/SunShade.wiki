@@ -29,21 +29,24 @@ Configured as “Generic (18)” and then a command line command to get the GPIO
 
 And finally setting the MQTT-server.
 
-Note: Since GPIO14 is available on the 6-pin header it will be used for the STOP-button. (GPIO0 will be UP and GPIO9 will be DOWN).
+Note: Since GPIO10 is available on the 6-pin header it will be used for the STOP-button. (GPIO0 will be UP and GPIO9 will be DOWN).
 
-The initial testing went OK, but there is one problem; button #3.
+The initial testing went OK, but there is one problem; **button #3**.
 
-As mentioned in the Tasmota-Wiki this button is connected to an unidentified chip that causes different behaviours of the board. You may have to step through different “operation modes” before the unit is under normal control.
+As mentioned in the Tasmota-Wiki this button is connected to an unidentified chip that causes different behaviors of the board. You may have to step through different “operation modes” before the unit is under normal control.
 
 The good thing is that once this mode is found it SEEMS to “survive” a power down/up.
 
-But for the unit to be placed in normal operation I would like to be sure of the behaviour of the unit.
+But for the unit to be placed in normal operation I would like to be sure of the behavior of the unit.
+
 Hence:
 ## HW modification
-After looking at the references shown at the end of this document and the circuit board traces, I ended up with schematics of the board:
+After looking at the references shown at the end of this document and the circuit board traces, I ended up with this schematics of the board:
 ![Schematics](https://github.com/ralmaas/SunShade/blob/master/pictures/geekcreit-schematics.png)
 The unknown chip was removed and a couple of wires applied as follows:
 ![patch](https://github.com/ralmaas/SunShade/blob/master/pictures/patch-on-unknown-chip.png)
+
+This makes the ESP8285 controlling the relay-drivers directly.
 ## Home Assistant
 Testing the unit with these yaml-settings:
 sensor/sunshade.yaml:
@@ -91,10 +94,10 @@ switch/sunshade.yaml:
   state_topic: "tele/SONOFF_SUN/INFO3"
 ```
 ## Node-RED to the rescue
-When testing I get a log-message in HA: The tele/SONOFF_SUN/STATE string returned is too long. HA has a max of 255 characters...
+When testing I get a log-message in HA: The tele/SONOFF_SUN/STATE string returned is "too long". HA have a maximum of 255 characters of an MQTT-string!
 OK: Setting up a small flow in Node-RED to extract the interesting parts of the STATE; Uptime, RSSI and BSSId
 ![HA](https://github.com/ralmaas/SunShade/blob/master/pictures/HA-demo-1.png)
-ToBeDone
+## ToBeDone
 Configure Tasmota to send button-state to Home Assistant without local relay-action.
 <table>
 <tr>

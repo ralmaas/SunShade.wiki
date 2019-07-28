@@ -103,5 +103,9 @@ Configure Tasmota to send button-state to Home Assistant without local relay-act
 <tr>
 <th>Button<th>MQTT<th><Action>
 <tr>
-<td>UP<td>Set relay on GPIO12 ACTIVE. Set ralay on GPIO5 active for 25 seconds>
-</table>
+<td>UP<td>Button #1 pressed<td>Set relay on GPIO12 ACTIVE. Set relay on GPIO5 active for 25 seconds
+</tr><tr>
+<td>DOWN<td>Button #2 pressed<td>Unset relay on GPIO12. Set relay on GPIO5 active for 25 seconds
+</tr><tr>
+<td>STOP<td>Button #3 pressed<td>Unset relay on GPIO12 and GPIO5. Clear timer.
+</tr></table>

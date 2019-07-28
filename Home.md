@@ -109,3 +109,7 @@ Configure Tasmota to send button-state to Home Assistant without local relay-act
 </tr><tr>
 <td>STOP<td>Button #3 pressed<td>Unset relay on GPIO12 and GPIO5. Clear timer.
 </tr></table>
+
+## References
+[Banggood site](https://www.banggood.com/Geekcreit-2-Channel-AC-85V-250V-APP-Remote-Control-WIFI-Wireless-Switch-Socket-For-Smart-Home-p-1114958.html)
+[ESP8285 datasheet](https://datasheet.lcsc.com/szlcsc/Coolkit-PSF-B04-GL_C168937.pdf)

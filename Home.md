@@ -16,3 +16,4 @@ The unit will have three buttons on the front:
 The Tx/Rx used for uploading the Tasmota code has to be soldered to the ESP8285 chip on the pins indicated above. Gnd and 3.3V will also be hooked up from the FTDI interface.
 Downloaded the Tasmota source code (version 6.6.0), compiled and uploaded.
 After the initial setup to local WiFi the Tasmota is configured for the module:
+![Tasmota-configuration](https://github.com/ralmaas/SunShade/blob/master/tasmota-config.png)

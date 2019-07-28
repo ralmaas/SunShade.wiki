@@ -88,3 +88,7 @@ switch/sunshade.yaml:
   unit_of_measurement: ""
   state_topic: "tele/SONOFF_SUN/INFO3"
 ```
+## Node-RED to the rescue
+When testing I get a log-message in HA: The tele/SONOFF_SUN/STATE string returned is too long. HA has a max of 255 characters...
+OK: Setting up a small flow in Node-RED to extract the interesting parts of the STATE; Uptime, RSSI and BSSId
+![HA](https://github.com/ralmaas/SunShade/blob/master/pictures/HA-demo-1.png)

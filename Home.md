@@ -49,12 +49,13 @@ sensor/sunshade.yaml:
   name: "SONOFF_SUN_Info1"
   unit_of_measurement: ""
   state_topic: "tele/SONOFF_SUN/INFO1"
+
+ - platform: mqtt
+  name: "SONOFF_SUN_Info2"
+  unit_of_measurement: ""
+  state_topic: "tele/SONOFF_SUN/INFO2"
+ - platform: mqtt
+   name: "SONOFF_SUN_Info3"
+   unit_of_measurement: ""
+   state_topic: "tele/SONOFF_SUN/INFO3"
 ```
-```- platform: mqtt
-  `name: "SONOFF_SUN_Info2"`
-  `unit_of_measurement: ""`
-  `state_topic: "tele/SONOFF_SUN/INFO2"`
-`- platform: mqtt`
-  `name: "SONOFF_SUN_Info3"`
-  `unit_of_measurement: ""`
-  `state_topic: "tele/SONOFF_SUN/INFO3"`

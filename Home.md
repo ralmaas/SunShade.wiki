@@ -1,7 +1,7 @@
 # SunShade project
 ## Warning !!!
 **A warning is required:**
-If the housing is removed on the Geekcreit Dual channel unit please pay utmost attention to the capacitor on the power-supply board. Long leads are in the open on the rectifier capacitor measuring above **310 V** !!!!
+If the housing is removed on the Geekcreit Dual-channel unit please pay utmost attention to the capacitor on the power-supply board. Long leads are in the open on the rectifier capacitor measuring above **310 Volt** !!!!
 
 ![Warning](https://github.com/ralmaas/SunShade/blob/master/pictures/warning.png) 
 

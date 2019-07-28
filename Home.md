@@ -45,15 +45,15 @@ The unknown chip was removed and a couple of wires applied as follows:
 ## Home Assistant
 Testing the unit with these yaml-settings:
 sensor/sunshade.yaml:
-_- platform: mqtt_
-  _name: "SONOFF_SUN_Info1"_
-  _unit_of_measurement: ""_
-  _state_topic: "tele/SONOFF_SUN/INFO1"_
-_- platform: mqtt_
-  _name: "SONOFF_SUN_Info2"_
-  _unit_of_measurement: ""_
-  _state_topic: "tele/SONOFF_SUN/INFO2"_
-_- platform: mqtt_
-  _name: "SONOFF_SUN_Info3"_
-  _unit_of_measurement: ""_
-  _state_topic: "tele/SONOFF_SUN/INFO3"_
+```- platform: mqtt`
+  ```name: "SONOFF_SUN_Info1"`
+  ```unit_of_measurement: ""`
+  ```state_topic: "tele/SONOFF_SUN/INFO1"`
+```- platform: mqtt`
+  `name: "SONOFF_SUN_Info2"`
+  `unit_of_measurement: ""`
+  `state_topic: "tele/SONOFF_SUN/INFO2"`
+`- platform: mqtt`
+  `name: "SONOFF_SUN_Info3"`
+  `unit_of_measurement: ""`
+  `state_topic: "tele/SONOFF_SUN/INFO3"`

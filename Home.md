@@ -19,7 +19,7 @@ The unit will have three buttons on the front:
 * STOP and
 * DOWN
 ## Programming
-The Tx/Rx used for uploading the Tasmota code has to be soldered to the ESP8285 chip on the pins indicated above. Gnd and 3.3V will also be hooked up from the FTDI interface.
+The Tx/Rx used for uploading the Tasmota code has to be soldered to the ESP8285 chip on the pins indicated above. Gnd and 3.3V will also be hooked up from the FTDI interface to the two topmost ports on the six-pin connector.
 
 Downloaded the Tasmota source code (version 6.6.0), compiled and uploaded.
 
@@ -27,7 +27,9 @@ After the initial setup to local WiFi the Tasmota is configured for the module:
 ![Tasmota-configuration](https://github.com/ralmaas/SunShade/blob/master/pictures/tasmota-config.png)
 Configured as “Generic (18)” and then a command line command to get the GPIO10 (Setoption51 on) 
 
-Note: Since GPIO14 is available on the 6-pin header it will be used for the STOP-button.
+And finally setting the MQTT-server.
+
+Note: Since GPIO14 is available on the 6-pin header it will be used for the STOP-button. (GPIO0 will be UP and GPIO9 will be DOWN).
 
 The initial testing went OK, but there is one problem; button #3.
 

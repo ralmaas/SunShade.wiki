@@ -112,4 +112,9 @@ Configure Tasmota to send button-state to Home Assistant without local relay-act
 
 ## References
 [Banggood site](https://www.banggood.com/Geekcreit-2-Channel-AC-85V-250V-APP-Remote-Control-WIFI-Wireless-Switch-Socket-For-Smart-Home-p-1114958.html)
+
 [ESP8285 datasheet](https://datasheet.lcsc.com/szlcsc/Coolkit-PSF-B04-GL_C168937.pdf)
+
+[Tasmota setup](https://github.com/arendst/Sonoff-Tasmota/wiki/Geekcreit-Sonoff-2-Channel-Relay-(AC-85V-250V))
+
+[Discussion on support](https://github.com/arendst/Sonoff-Tasmota/issues/1970)

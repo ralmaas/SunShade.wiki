@@ -1,5 +1,5 @@
-SunShade project
-# Introduction
+# SunShade project
+## # Introduction
 Bought the Geekcreit 2-channel relay from Banggood because it had:
 •	Support in Tasmota
 •	Two independent relays, both  with NO, NC and CO available

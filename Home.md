@@ -35,4 +35,4 @@ Hence:
 After looking at the references shown at the end of this document and the circuit board traces, I ended up with schematics of the board:
 ![Schematics](https://github.com/ralmaas/SunShade/blob/master/geekcreit-schematics.png)
 The unknown chip was removed and a couple of wires applied as follows:
-
+![patch](https://github.com/ralmaas/SunShade/tree/master/pictures)

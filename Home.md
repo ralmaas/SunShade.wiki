@@ -32,3 +32,5 @@ The good thing is that once this mode is found it SEEMS to “survive” a power
 But for the unit to be placed in normal operation I would like to be sure of the behaviour of the unit.
 Hence:
 ## HW modification
+After looking at the references shown at the end of this document and the circuit board traces, I ended up with schematics of the board:
+![Schematics](https://github.com/ralmaas/SunShade/blob/master/geekcreit-schematics.png)

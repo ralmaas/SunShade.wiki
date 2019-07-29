@@ -26,6 +26,7 @@ Downloaded the Tasmota source code (version 6.6.0), compiled and uploaded.
 
 After the initial setup to local WiFi the Tasmota is configured for the module:
 ![Tasmota-configuration](https://github.com/ralmaas/SunShade/blob/master/pictures/tasmota-config.png)
+
 Configured as “Generic (18)” and then a command line command to get the GPIO10 (Setoption51 on) 
 
 And finally setting the MQTT-server.

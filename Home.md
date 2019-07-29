@@ -49,6 +49,8 @@ After looking at the references shown at the end of this document and the circui
 The unknown chip was removed and a couple of wires applied as follows:
 ![patch](https://github.com/ralmaas/SunShade/blob/master/pictures/patch-on-unknown-chip.png)
 
+Result:
+![Soldered patch](https://github.com/ralmaas/SunShade/blob/master/pictures/solder-patch.png)
 This makes the ESP8285 controlling the relay-drivers directly.
 ## Home Assistant
 Testing the unit with these yaml-settings:

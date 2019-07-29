@@ -100,11 +100,13 @@ OK: Setting up a small flow in Node-RED to extract the interesting parts of the 
 ![NR-flow](https://github.com/ralmaas/SunShade/blob/master/pictures/node-red-flow.png)
 
 And I get this in HASS GUI:
+
 ![HA](https://github.com/ralmaas/SunShade/blob/master/pictures/HA-demo-1.png)
 ## Automation
 The finished unit have got two buttons on the front:
 * DOWN / STOP and
 * UP
+
 Initial state is both relays are in OFF-state.
 Pressing button DOWN/STOP will engage relay #1, and since relay #2 is disengaged the curtain will go down.
 After 25 seconds the relay will be disengaged.

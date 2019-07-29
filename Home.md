@@ -96,6 +96,9 @@ switch/sunshade.yaml:
 ## Node-RED to the rescue
 When testing I get a log-message in HASS: The tele/SONOFF_SUN/STATE string returned is "too long". HASS have a maximum of 255 characters of an MQTT-string!
 OK: Setting up a small flow in Node-RED to extract the interesting parts of the STATE; Uptime, RSSI and BSSId
+
+![NR-flow](https://github.com/ralmaas/SunShade/blob/master/pictures/node-red-flow.png)
+And I get this in HASS GUI:
 ![HA](https://github.com/ralmaas/SunShade/blob/master/pictures/HA-demo-1.png)
 ## ToBeDone
 Configure Tasmota to send button-state to Home Assistant without local relay-action.

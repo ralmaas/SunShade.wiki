@@ -98,20 +98,25 @@ When testing I get a log-message in HASS: The tele/SONOFF_SUN/STATE string retur
 OK: Setting up a small flow in Node-RED to extract the interesting parts of the STATE; Uptime, RSSI and BSSId
 
 ![NR-flow](https://github.com/ralmaas/SunShade/blob/master/pictures/node-red-flow.png)
+
 And I get this in HASS GUI:
 ![HA](https://github.com/ralmaas/SunShade/blob/master/pictures/HA-demo-1.png)
-## ToBeDone
-Configure Tasmota to send button-state to Home Assistant without local relay-action.
-<table>
-<tr>
-<th>Button<th>MQTT<th><Action>
-<tr>
-<td>UP<td>Button #1 pressed<td>Set relay on GPIO12 ACTIVE. Set relay on GPIO5 active for 25 seconds
-</tr><tr>
-<td>DOWN<td>Button #2 pressed<td>Unset relay on GPIO12. Set relay on GPIO5 active for 25 seconds
-</tr><tr>
-<td>STOP<td>Button #3 pressed<td>Unset relay on GPIO12 and GPIO5. Clear timer.
-</tr></table>
+## Automation
+The finished unit have got two buttons on the front:
+* DOWN / STOP and
+* UP
+Initial state is both relays are in OFF-state.
+Pressing button DOWN/STOP will engage relay #1, and since relay #2 is disengaged the curtain will go down.
+After 25 seconds the relay will be disengaged.
+
+Pressing button DOWN/STOP will engage relay #1, and since relay #2 is disengaged the curtain will go down.
+After 25 seconds the relay will be disengaged.
+
+Pressing button UP will engage relay #2 and the automation will also engage relay #1. The curtain will go up.
+After 25 seconds the relays will be disengaged.
+
+Pressing the DOWN/STOP button while the motor is running will cause it to stop (relay #1 is disengaged)
+After 25 seconds the automation will disengage both relays.
 
 ## References
 [Banggood site](https://www.banggood.com/Geekcreit-2-Channel-AC-85V-250V-APP-Remote-Control-WIFI-Wireless-Switch-Socket-For-Smart-Home-p-1114958.html)

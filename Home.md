@@ -94,7 +94,7 @@ switch/sunshade.yaml:
   state_topic: "tele/SONOFF_SUN/INFO3"
 ```
 ## Node-RED to the rescue
-When testing I get a log-message in HA: The tele/SONOFF_SUN/STATE string returned is "too long". HA have a maximum of 255 characters of an MQTT-string!
+When testing I get a log-message in HASS: The tele/SONOFF_SUN/STATE string returned is "too long". HASS have a maximum of 255 characters of an MQTT-string!
 OK: Setting up a small flow in Node-RED to extract the interesting parts of the STATE; Uptime, RSSI and BSSId
 ![HA](https://github.com/ralmaas/SunShade/blob/master/pictures/HA-demo-1.png)
 ## ToBeDone

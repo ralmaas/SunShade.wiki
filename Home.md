@@ -13,6 +13,7 @@ Bought the Geekcreit 2-channel relay from Banggood because it had:
 The motor for the Sun-shade is running on 220V and has one common terminal and one terminal for UP and one for DOWN.
 The connection of the Geekcreit will be as this:
 ![patching](https://github.com/ralmaas/SunShade/blob/master/pictures/power-attachment.png)
+
 The top left relay will determine the direction and the bottom left relay will complete the circuit.
 The unit will have three buttons on the front:
 * UP
@@ -43,6 +44,7 @@ Hence:
 ## HW modification
 After looking at the references shown at the end of this document and the circuit board traces, I ended up with this schematics of the board:
 ![Schematics](https://github.com/ralmaas/SunShade/blob/master/pictures/geekcreit-schematics.png)
+
 The unknown chip was removed and a couple of wires applied as follows:
 ![patch](https://github.com/ralmaas/SunShade/blob/master/pictures/patch-on-unknown-chip.png)
 

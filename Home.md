@@ -51,7 +51,8 @@ The unknown chip was removed and a couple of wires applied as follows:
 
 Result:
 ![Soldered patch](https://github.com/ralmaas/SunShade/blob/master/pictures/solder-patch.png)
-This makes the ESP8285 controlling the relay-drivers directly.
+
+This makes the ESP8285 controlling the relay-drivers **directly**.
 ## Home Assistant
 Testing the unit with these yaml-settings:
 sensor/sunshade.yaml:
